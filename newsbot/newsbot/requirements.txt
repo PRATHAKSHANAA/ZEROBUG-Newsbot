@@ -1,0 +1,6 @@
+gradio
+duckduckgo-search
+aiohttp
+trafilatura
+textblob
+spacy
